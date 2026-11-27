@@ -26,7 +26,7 @@ Locally, this application uses port 8080 because process.env.PORT is usually not
 
 ## Developer
 
-Name: Sherwin Jonathan.P
+Name: Sherwin Jonathan
 
 Roll Number: 2648054
 
